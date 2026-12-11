@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#175744">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="stylesheet" href="/styles.css">
+    <title>Happy Poker</title></head>
+<body>
+<main class="app">
+    <header>
+        <div><p class="eyebrow">A friendly card game</p>
+            <h1>Happy Poker</h1></div>
+        <button id="helpButton" class="secondary">How to play</button>
+    </header>
+    <section class="wallet">
+        <div><span>YOUR VIRTUAL WALLET</span><strong id="wallet">£100</strong></div>
+        <small>Play money only · No real money</small></section>
+    <section class="panel"><h2 id="heading">Ready for a hand?</h2>
+        <p id="instruction" aria-live="polite">Choose your starting bet, then deal the cards.</p>
+        <div class="bet-panel">
+            <div class="bet-line"><b>YOUR BET</b><strong id="bet">£10</strong></div>
+            <div class="bet-controls">
+                <button id="lessButton" aria-label="Decrease bet">−</button>
+                <button id="moreButton" aria-label="Increase bet">+</button>
+            </div>
+            <small id="betHelp">You can change your bet after each card.</small></div>
+        <div class="cards" aria-label="Five playing cards">
+            <button class="playing-card face-down" data-card="0" disabled aria-label="Reveal card 1"><span class="back">?</span><span
+                    class="number">1</span></button>
+            <button class="playing-card face-down" data-card="1" disabled aria-label="Reveal card 2"><span class="back">?</span><span
+                    class="number">2</span></button>
+            <button class="playing-card face-down" data-card="2" disabled aria-label="Reveal card 3"><span class="back">?</span><span
+                    class="number">3</span></button>
+            <button class="playing-card face-down" data-card="3" disabled aria-label="Reveal card 4"><span class="back">?</span><span
+                    class="number">4</span></button>
+            <button class="playing-card face-down" data-card="4" disabled aria-label="Reveal card 5"><span class="back">?</span><span
+                    class="number">5</span></button>
+        </div>
+        <div class="progress"><span id="progressText">No cards revealed yet</span>
+            <div><i id="progressBar"></i></div>
+        </div>
+        <div class="actions">
+            <button id="dealButton" class="primary">DEAL CARDS</button>
+            <button id="nextButton" class="primary" hidden>START NEXT HAND</button>
+        </div>
+        <div class="outcome" id="outcome" aria-live="polite"><span>🍀</span><b>Good luck. Take your time.</b></div>
+        <small class="note">Every hand earns a reward. There is no rush and no real-money betting.</small></section>
+    <footer>
+        <button id="resetButton" class="text-button">Reset wallet to £100</button>
+    </footer>
+</main>
+<dialog id="helpDialog">
+    <div class="dialog-content">
+        <button id="closeHelp" class="close" aria-label="Close">✕</button>
+        <p class="eyebrow">How to play</p>
+        <h2>Five cards, one at a time</h2>
+        <ol>
+            <li>Choose your starting bet.</li>
+            <li>Press <b>Deal cards</b>.</li>
+            <li>Touch each card to reveal it, one at a time.</li>
+            <li>After each card, increase or decrease your bet, or leave it unchanged.</li>
+            <li>After all five cards are shown, your reward is added to your wallet.</li>
+        </ol>
+        <p>Your virtual wallet is saved on this device. This game uses no real money.</p>
+        <button id="gotIt" class="primary">GOT IT</button>
+    </div>
+</dialog>
+<script src="/app.js"></script>
+</body>
+</html>
